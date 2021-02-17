@@ -7,6 +7,6 @@ Terdapat beberapa bahan yang diperlukan untuk memulai Instalai Web Server Apache
 
 ## Proses Penginstalan
 1.
-https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/su.png
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/su.png)
 
 
