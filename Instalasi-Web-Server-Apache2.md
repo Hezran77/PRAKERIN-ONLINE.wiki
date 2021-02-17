@@ -33,6 +33,7 @@ Terdapat beberapa bahan yang diperlukan untuk memulai Instalai Web Server Apache
 ![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/buat%20folder%20dengan%20mkdir.png)
 
 9. Masukkan perintah _chmod -R 755(namafile)_, karena nama Direktori saya PRAKERIN, maka perintah-nya **_chmod -R 755 PRAKERIN_**.
+
 ![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/chmod%20-755.png)
 
 10. Pindah ke Direktori yang kita buat tadi dengan perintah **_cd PRAKERIN__** dan buatlah file teks baru. Saya akan membuat fie teks-nya dengan nama 
