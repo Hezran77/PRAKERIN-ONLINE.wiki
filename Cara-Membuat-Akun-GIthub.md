@@ -4,7 +4,7 @@
 2. Pilih menu Sign Up pada kanan atas untuk memulai membuat akun baru.
 ![](https://github.com/Muhammadfauzanheryan/Prakerin/raw/main/Screenshot_1.jpg)
 
-3. Isi Username, E-mail, dan Password kalian yang sesuai.
+3. Isi Username, E-mail, dan Password yang sesuai.
 ![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Membuat%20Akun%20Github/Bikin%20akun.png)
 
 4. Masih di halaman yang sama, lakukan verifikasi dengan memilih gambar yang benar, jika sudah klik _Create account._
