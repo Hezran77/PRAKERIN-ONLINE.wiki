@@ -41,5 +41,38 @@ LAMPIRAN dengan perintah **_LAMPIRAN.txt_**.
 
 ![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/cd%20PRAKERIN.png)
 
+11. Selanjutnya masuk ke file yang telah dibuat tadi dengan perintah **_nano LAMPIRAN.txt_**.
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/masuk%20ke%20folder%20teks%20nya%2C%20nano%20lampiran.png)
+
+12. Kemudian tulislah suatu kalimat dalam file tersebut, contoh disini saya mengetik **"SELAMAT DATANG !"**. Setelah itu kita save.
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/isi%20teks%20dalam%20LAMPIRAN.txt.png)
+
+13. Selanjutnya pindah direktori dengan perintah cd /etc/apache2, kemudian cd sites-available. Jika sudah ketik perintah ls -lah untuk menampilkan file yang terdapat di direktori tersebut.
+
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/masuk%20ke%20ditektori%20apache%202%2C%20kkkk.png)
+
+14. Kemudian copy file _**000-default.conf**_ dengan nama yang berbeda, disini saya akan meng-copy nya dengan nama **PRAKERIN.conf**. Ketikkan perintah _**cp 000-default.conf**_ _**PRAKERIN.conf**_ untuk meng-copy nya. Jika sudah buka file yang telah dicopy dengan perintah _**nano PRAKERIN.conf.**_
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/copy%20000%20default.png)
+
+15. Pada bagian document root tambahkan nama direktori yang telah dibuat tadi. Karena tadi saya membuat dengan nama PRAKERIN, jadi tambahkan saja **/PRAKERIN** setelah **/html** contohnya seperti gambar. Jika sudah silahkan di save.
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/tambahkan%20prakerin%20setelah%20html.png)
+
+16. Selanjutnya masukkan perintah _**a2ensite prakerin.conf**_ untuk mengaktifkan vhost yang telah dibuat pada apache.
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/a2ensite%20PRAKERIN.conf.png)
+
+17. Kemudian masukkan perintah _**cd /var/www**_ untuk berpindah kedirektori _**/var/www.**_ Selanjutnya pindahkan direktori prakerin ke dalam folder html dengan perintah_** mv PRAKERIN -t html**_ dan ketikkan _**ls -lah**_ untuk melihat isi direktori _**/var/www.**_
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/mv%20PRAKERIN.png)
+
+18. Selanjutnya masuk ke direktori html dengan perintah _**cd html**_ dan ketikkan perintah _**ls -lah**_ untuk melihat direktori prakerin yang telah dipindahkan tadi telah ada atau tidak.
+
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/nge%20cek%20di%20direktori%20html.png)
+
+19. Kemudian masukkan perintah _**systemctl restart apache2**_ untuk merestart apache nya.
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/systemctl%20reload.png)
+
+20. Salanjutnya akses webserver apache pada browser (Saya menggunakan Chrome) dengan menuliskan **ip address/namafolder**, jadi nya seperti ini **192.168.43.43/PRAKERIN** pada kolom pencarian Browser. Lalu klik file LAMPIRAN.txt untuk melihat-nya.
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/buka%20di%20browser.png)
+
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/kelar%20anjeng.png)
 
 
