@@ -41,15 +41,19 @@ Angka 7 berasal dari hasil 1 + 2 + 4 = 1(Execute), 2(Write), 4(Read). Jadi 7 men
 
 # Tugas
 1. Login sebagai super user / root
+
 ![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20chmod%20user/masuk%20ke%20super%20user%20dulu.png)
 
 2. Buat User baru dengan perintah **useradd [namauser]**. Sebagai contoh, Saya memakai nama teman - teman Sekolah Saya.
+
 ![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20chmod%20user/buat%20user%20add.png)
 
 3. Selanjutnya buat grup dengan perintah **groupadd [namagrup]** sekaligus buat folder di dalamnya dengan perintah **mkdir -p [namafolder]**.
+
 ![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20chmod%20user/mkdir%20prakerin%20dan%20groupadd%20.png)
 
 4. Atur pembagian user ke dalam grup yang berbeda - beda. Ketik perintah **usermod -a [namauser] -d [nama grup] -G [namagrup]**.
+
 ![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20chmod%20user/useermod%20-a%20.png)
 
 5. Lakukan pengecekan apabila user sudah masuk kedalam grup-nya. Cek menggunakan perintah **cat /etc/group**.
