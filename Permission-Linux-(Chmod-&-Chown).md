@@ -11,16 +11,19 @@ Setiap file dan folder mempunyai kepemilikan yaitu owner dan group. Sedangkan ot
 2. group = Semua user merupakan anggota dari group yang sama. 
 3. others = Semua user lain di dalam sistem yang bukan owner atau member dari sebuah group.
 
-Maka kepemilikan Linux menjadi : 
-**Ugo **
-u = user  
-g = group  
-o = other
+Maka kepemilikan Linux menjadi  : 
+**Ugo**
+
+* u = user  
+* g = group  
+* o = other
 
 Permission File Linux Seperti ini : 
 **d rwx rwx rwx**
-d           = Direktori
-rwx pertama = Permission User
-rwx kedua   = Permission Group
-rwx ketiga  = Permission Other
+
+* d           = Direktori
+* rwx pertama = Permission User
+* rwx kedua   = Permission Group
+* rwx ketiga  = Permission Other
+
 
