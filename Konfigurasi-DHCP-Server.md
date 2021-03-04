@@ -5,7 +5,37 @@ Dynamic Host Configuration Protocol atau yang akrab disebut dengan DHCP di kalan
 itulah sedikit penjelasan mengenai DHCP Server. Sekarang kita mulai langkah - langkah konfigurasi nya. Saya memakai Sistem Operasi Linux Debian 9.5 .
 
 ## Langkah - langkah
-1. Kita siapkan Paket Repositori nya terlebih dahulu dengan perintah **nano /etc/apt/sources.list**. 
+1. Kita siapkan Paket Repositori nya terlebih dahulu dengan perintah **nano /etc/apt/sources.list**. Setelah itu save **CTRL + X**. 
+
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20DHCP/nano%20apt%20sources.list.png)
+
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20DHCP/isi%20repo%20nya.png)
+
+2. Update repositori nya, **apt-get update**.
+
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20DHCP/apt-get%20update.png)
+
+3. Install paket untuk DHCP server dengan perintah, **apt-get install isc-dhcp-server**
+
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20DHCP/install.png)
+
+4. Buka file dhcp.conf dengan perintah **nano /etc/dhcp/dhcpd.conf**.
+
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20DHCP/dhcpd.conf.png)
+
+Edit pada bagian "Slightly" hapus tanda pagar "#" dari subnet hingga tanda }. Lalu edit konfigurasi IP dan domain yang sesuai untuk dhcp server. Setelah itu silahkan di save.
+
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20DHCP/ubah%20konfig%20dhcpd.conf.png)
+
+5. Ketik perintah nano **/etc/default/isc-dhcp-server**.
+
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20DHCP/etc%20defaut%20isc%20dhcp%20server.png)
+
+6. 
+
+
+
+ 
 
 
 
