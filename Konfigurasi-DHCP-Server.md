@@ -31,7 +31,33 @@ Edit pada bagian "Slightly" hapus tanda pagar "#" dari subnet hingga tanda }. La
 
 ![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20DHCP/etc%20defaut%20isc%20dhcp%20server.png)
 
-6. 
+6. Tambahkan **enp0s3** pada bagian Interfaces 4.
+
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20DHCP/tambahkan%20enp0s8%20pada%20ipv4.png)
+
+7. Ketik **nano /etc/resolv.conf** . Edit nameserver sesuai ip address dhcp dan search hostname.
+
+[](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20DHCP/resolv.conf.png)
+
+8. Lakukan network restart dengan perintah **/etc/init.d/networking restart** hingga berstatus ok.
+
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20DHCP/init.d%20networking%20restart.png)
+
+9. Reboot sistem dengan perintah **systemctl reboot**
+
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20DHCP/systemctl%20reboot.png) 
+
+10. Lalu restart dhcp server dengan perintah **systemctl restart isc-dhcp-server**.
+
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20DHCP/systtemctl%20restart%20dhcp%20server.png)
+
+11. Cek status dhcp server, apakah sudah aktif atau belum. **systemctl status isc-dhcp-server**. 
+
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20DHCP/hehe.png)
+
+
+
+
 
 
 
