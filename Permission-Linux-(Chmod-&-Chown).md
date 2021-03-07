@@ -184,7 +184,7 @@ User sudah masuk ke dalam grup semua
 
 4. Maka tertulis __Permission denied__ sebab uses diluar grup tidak mendapat akses read, write dan execute (rwx).
 
-![]()
+![](https://github.com/Hezran77/PRAKERIN-ONLINE/blob/main/Tugas%20chmod%20user/GROUP/ERROR%20PERMISSION%20DENIED.png)
 
 
 
